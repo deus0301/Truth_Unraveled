@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5582737fe592fe4696b6ee1647aa5e7, type: 3}
+  m_Name: Rope
+  m_EditorClassIdentifier: Assembly-CSharp::Truth.Inventory.ItemInfo
+  itemId: 1
+  itemName: Rope
+  prefab: {fileID: 4636472368194093931, guid: ac4ad031fb963654a80fab7171909231, type: 3}
+  category: 0
+  inventorySprite: {fileID: 21300000, guid: 31718d124e48dd947922c69922378794, type: 3}
+  description: 
+  textContent: 
+  isInteractableOnly: 0
+  suspectId: 

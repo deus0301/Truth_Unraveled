@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd3a7e2dc9bd4944e8d0e43c16c2a50f, type: 3}
+  m_Name: ColonelRichards
+  m_EditorClassIdentifier: Assembly-CSharp::Truth.Murder.SuspectInfo
+  suspectId: 1
+  suspectName: Colonel Richards
+  portrait: {fileID: 0}
+  identifierPrefab: {fileID: 4452526895959206773, guid: f733d16466f7ce548b3820aa43e5411b, type: 3}
+  identifierSprite: {fileID: 21300000, guid: c75157055ba2116409a4163769e2a1d5, type: 3}
+  identifierName: Glasses
+  identifierDescription: 
+  textClueA: {fileID: 11400000, guid: 9fe64cc97fd0d344f8e16d147f9d9997, type: 2}
+  textClueB: {fileID: 11400000, guid: 8ccf45f37d946c74a924ee09ccf54ed1, type: 2}

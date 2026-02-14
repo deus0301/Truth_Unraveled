@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5582737fe592fe4696b6ee1647aa5e7, type: 3}
+  m_Name: Revolver
+  m_EditorClassIdentifier: Assembly-CSharp::Truth.Inventory.ItemInfo
+  itemId: 7
+  itemName: Revolver
+  prefab: {fileID: 697110967001079087, guid: 9d219412325324e46b8c164e0f9dedf0, type: 3}
+  category: 0
+  inventorySprite: {fileID: 21300000, guid: 20d1022017b03214785e06ed59362103, type: 3}
+  description: 
+  textContent: 
+  isInteractableOnly: 0
+  suspectId: 

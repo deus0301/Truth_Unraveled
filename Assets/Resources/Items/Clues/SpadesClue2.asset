@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5582737fe592fe4696b6ee1647aa5e7, type: 3}
+  m_Name: SpadesClue2
+  m_EditorClassIdentifier: Assembly-CSharp::Truth.Inventory.ItemInfo
+  itemId: 2_Clue2
+  itemName: Bookstore Receipt
+  prefab: {fileID: 8748315801612852147, guid: c04d8997d2b8ba441810f02f697a0eeb, type: 3}
+  category: 2
+  textContent: 'Premium fountain pen purchased by: Professor Spades. Same model also
+    viewed by Colonel Richards and Miss Jackie.'
+  isInteractableOnly: 1
+  suspectId: 2

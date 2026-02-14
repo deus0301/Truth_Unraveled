@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4131556275263675868
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7507512361431307084}
+  - component: {fileID: 5894445088923938572}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7507512361431307084
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4131556275263675868}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.58801, y: 2.77031, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5894445088923938572
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4131556275263675868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f43cff9d6375cae49add1c0ec810c23b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Truth.Game.GameManager
+  weapons:
+  - {fileID: 11400000, guid: 8adcceb2fa301ba479510c53b56bef21, type: 2}
+  - {fileID: 11400000, guid: 54416a62027facf46a04669865b4b1b8, type: 2}
+  - {fileID: 11400000, guid: 25e49d7ec19fa6d44b8af8b73af2d863, type: 2}
+  - {fileID: 11400000, guid: b8980190655ac4e47ba2ceebb79ad77b, type: 2}
+  - {fileID: 11400000, guid: c77199f8a6c80a543a48d0e03575796b, type: 2}
+  - {fileID: 11400000, guid: f1b589606db495242b1f2b1b56b7c7a9, type: 2}
+  - {fileID: 11400000, guid: 932bd7e316f205b41875371ea60e0d0e, type: 2}
+  suspects:
+  - {fileID: 11400000, guid: 4c7e73673c6120343978e0adc54e4c0e, type: 2}
+  - {fileID: 11400000, guid: 3f72600e7aded114988f05d57ab35ab7, type: 2}
+  - {fileID: 11400000, guid: caf6c16cd9ad3a748bec11a95d633b8a, type: 2}
+  - {fileID: 11400000, guid: aeacfdf1c966579448f9c801245a1278, type: 2}
+  - {fileID: 11400000, guid: 23977ef3159baf747a87e5de1fd71b7a, type: 2}
+  - {fileID: 11400000, guid: ad190f85add71104cad272a72fe009b7, type: 2}
+  rooms:
+  - {fileID: 3175512490541618815, guid: ea55aee0c15452343ae440cab2058594, type: 3}
+  - {fileID: 6548647491184487418, guid: c2c7b82017c4fd94baec5fd6e755a61d, type: 3}
+  - {fileID: 6457196036458850052, guid: 0f92de96e6429f845b0983d21783f26b, type: 3}
+  - {fileID: 8091266814758944390, guid: de008c7e25840a04b961827d1d30187c, type: 3}
+  - {fileID: 1357077343703320348, guid: 07f1705419de46a4496f2934d89f8599, type: 3}
+  - {fileID: 945720101651333172, guid: 98cf4031237e00249a3f58e3d3100890, type: 3}
+  - {fileID: 4304995740685219817, guid: fd01d92158aa55a4da739acde05d7dce, type: 3}
+  - {fileID: 7652814738052001499, guid: ccc851dfb32026e4ab13b5eefafacb77, type: 3}

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5582737fe592fe4696b6ee1647aa5e7, type: 3}
+  m_Name: JackieClue1
+  m_EditorClassIdentifier: Assembly-CSharp::Truth.Inventory.ItemInfo
+  itemId: 0_Clue1
+  itemName: Wine Cellar Log
+  prefab: {fileID: 2229913684269880992, guid: 3aa01b5bdf7e29e429219807aaf9d6f2, type: 3}
+  category: 2
+  textContent: 'Inventory record: Bottles checked out today - Miss Jackie (Bordeaux
+    ''89), Colonel Richards (Scotch), Professor Spades (Cognac).'
+  isInteractableOnly: 1
+  suspectId: 0
